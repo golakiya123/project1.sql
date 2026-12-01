@@ -1,0 +1,6 @@
+ProductID,ProductName,Price,Stock
+201,Laptop,45000.00,10
+202,Mobile,18000.00,20
+203,Keyboard,800.00,15
+204,Mouse,500.00,30
+205,Headphones,1200.00,0
